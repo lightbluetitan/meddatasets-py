@@ -1,0 +1,17 @@
+site_name: meddatasets
+site_description: A curated collection of medical and healthcare datasets for data analysis, clinical research, epidemiology, and education
+site_author: Renzo Caceres Rossi
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    scheme: default
+    primary: blue grey
+    accent: white
+
+nav:
+  - Home: index.md
+  - Examples: examples.md
